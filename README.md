@@ -1,114 +1,141 @@
+<!-- ═══════════════════ HERO ═══════════════════ -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/trinib/trinib/main/images/marquee.svg" width="100%" alt="Pacman Border" />
-  
-  <br><br>
 
-  <a href="https://github.com/Dhani1141">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&pause=1000&color=FACC15&center=true&vCenter=true&width=800&height=70&lines=INSERT+COIN+TO+START...;EATING+BUGS+LIKE+DOTS...;BUILDING+SYSTEM+ARCHITECTURE...;LEVELING+UP..." alt="Typing Header">
-  </a>
-  
-  <br><br>
-  
-  <img src="https://raw.githubusercontent.com/trinib/trinib/main/images/marquee.svg" width="100%" alt="Pacman Border" />
+<img width="100%" src="./assets/hero.svg" alt="Dhani Elkunyuk's — Fullstack Engineer · Backend Architect · IoT Builder" />
+
+<br/><br/>
+
+<a href="https://nyukprem.vercel.app"><img src="https://img.shields.io/badge/Nyuk's_App-06B6D4?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Nyuk's App" /></a>
+<a href="https://logbook-instan.vercel.app"><img src="https://img.shields.io/badge/Logbook_Instan-6366F1?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=0D1117" alt="Logbook Instan" /></a>
+<a href="https://skor-bulutangkis.vercel.app"><img src="https://img.shields.io/badge/BWF_Bracket-8B5CF6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0D1117" alt="Skor Bulutangkis" /></a>
+<a href="https://github.com/Dhani1141?tab=repositories"><img src="https://img.shields.io/badge/Repositories-10B981?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Repositories" /></a>
+<img src="https://komarev.com/ghpvc/?username=Dhani1141&label=Profile+Views&color=06B6D4&style=for-the-badge&labelColor=0D1117" alt="Profile Views" />
+
 </div>
 
-<br>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<table align="center" style="border: 2px solid #FACC15; background-color: #0D1117; width: 85%; text-align: center; border-radius: 8px;">
-  <tr>
-    <td align="center" style="padding: 15px;">
-      <img src="https://api.iconify.design/lucide:user.svg?color=%2300E5FF" width="28" style="vertical-align: middle;" />
-      <strong style="color: #FFFFFF; font-size: 18px; font-family: monospace;">PLAYER:</strong> <span style="color: #FACC15; font-size: 18px; font-family: monospace;">ELKUNYUK'S</span>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      <img src="https://api.iconify.design/lucide:cpu.svg?color=%23FF007F" width="28" style="vertical-align: middle;" />
-      <strong style="color: #FFFFFF; font-size: 18px; font-family: monospace;">CLASS:</strong> <span style="color: #FACC15; font-size: 18px; font-family: monospace;">BACKEND ARCHITECT</span>
-    </td>
-  </tr>
-</table>
-
-<br><br>
+<!-- ═══════════════════ ABOUT ═══════════════════ -->
+## <img src="./assets/icon-about.svg" width="24" align="center" /> &nbsp;About Me
 
 <div align="center">
-  <h2 style="color: #FACC15;">
-    <img src="https://api.iconify.design/lucide:gamepad-2.svg?color=%2300E5FF" width="35" style="vertical-align: middle;" />
-    POWER-UPS & ARSENAL
-    <img src="https://api.iconify.design/lucide:gamepad-2.svg?color=%23FF007F" width="35" style="vertical-align: middle;" />
-  </h2>
-  
-  <p align="center">
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-    <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx">
-    <br><br>
-    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-    <img src="https://img.shields.io/badge/IoT-8A2BE2?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="IoT">
-  </p>
+
+<img width="100%" src="./assets/about.svg" alt="About Dhani — Terminal Profile" />
+
 </div>
 
-<br><br>
+**Fullstack Engineer &amp; Backend Architect** based in **Samarinda, Indonesia** 🇮🇩
+
+Currently studying **Informatics Engineering** at **Universitas Muhammadiyah Kalimantan Timur (UMKT)**. I enjoy turning repetitive, messy workflows into fast, automated web systems — spanning **Next.js / TypeScript** web apps, **Laravel &amp; FastAPI** backends, headless PDF/automation engines, and **Linux / Docker / IoT** infrastructure.
+
+> 🎓 &nbsp;**Campus** &nbsp;·&nbsp; Universitas Muhammadiyah Kalimantan Timur — Informatics Engineering
+>
+> 🎯 &nbsp;**Core Focus** &nbsp;·&nbsp; Backend system architecture, automated web tools, &amp; edge deployments
+>
+> ⚙️ &nbsp;**What I Build** &nbsp;·&nbsp; Tournament bracket engines, headless PDF generators, geolocation beacons, &amp; Liquid Glass UIs
+>
+> 🌱 &nbsp;**Currently Exploring** &nbsp;·&nbsp; High-concurrency APIs, Three.js / WebGL interfaces, &amp; hardware telemetry with IoT
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<!-- ═══════════════════ FEATURED SYSTEMS ═══════════════════ -->
+## <img src="./assets/icon-projects.svg" width="24" align="center" /> &nbsp;Featured Live Systems
 
 <div align="center">
-  <h2 style="color: #FACC15;">
-    <img src="https://api.iconify.design/lucide:trophy.svg?color=%23FACC15" width="35" style="vertical-align: middle;" />
-    ACHIEVEMENTS UNLOCKED
-    <img src="https://api.iconify.design/lucide:trophy.svg?color=%23FACC15" width="35" style="vertical-align: middle;" />
-  </h2>
-  <img src="https://github-profile-trophy.vercel.app/?username=Dhani1141&theme=gitdimmed&no-frame=true&no-bg=true&margin-w=4" alt="Trophies">
+
+<img width="100%" src="./assets/projects.svg" alt="Featured Live Systems Showcase" />
+
 </div>
 
-<br><br>
+<br/>
+
+| System | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Nyuk's — AM Generator Pro** | Liquid Glass Edition creative preset &amp; utility web application | `JavaScript` · `HTML5` · `UI/UX` | [Live App ↗](https://nyukprem.vercel.app) · [Repo](https://github.com/Dhani1141/Nyuks) |
+| **Logbook PKL Instan** | Automated UMKT internship logbook &amp; headless PDF generator | `Next.js 16` · `Three.js` · `Puppeteer` | [Live App ↗](https://logbook-instan.vercel.app) · [Repo](https://github.com/Dhani1141/logbook-instan) |
+| **Skor Bulutangkis BWF** | Tournament manager with Double Elimination Bracket &amp; BWF scoring | `TypeScript` · `React` · `Zustand` | [Live App ↗](https://skor-bulutangkis.vercel.app) · [Repo](https://github.com/Dhani1141/skor-bulutangkis) |
+| **SLA Validator Core** | Service-level compliance &amp; automated validation core utility | `JavaScript` · `HTML5` · `Validation` | [Live App ↗](https://sla-validator-core.vercel.app) · [Repo](https://github.com/Dhani1141/sla-validator-core) |
+| **Secure Geo Beacon** | Real-time geolocation telemetry &amp; tracking beacon web interface | `JavaScript` · `Geolocation API` | [Live App ↗](https://secure-geo-beacon.vercel.app) · [Repo](https://github.com/Dhani1141/Secure-Geo-Beacon) |
+| **Nota Instan** | Fast digital receipt &amp; invoice generator built for instant delivery | `TypeScript` · `Web App` | [Live App ↗](https://nota-instan.vercel.app) · [Repo](https://github.com/Dhani1141/nota-instan) |
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<!-- ═══════════════════ TELEMETRY ═══════════════════ -->
+## <img src="./assets/icon-stats.svg" width="24" align="center" /> &nbsp;GitHub Telemetry
 
 <div align="center">
-  <h2 style="color: #FACC15;">
-    <img src="https://api.iconify.design/lucide:swords.svg?color=%2300E5FF" width="35" style="vertical-align: middle;" />
-    HIGH SCORES
-    <img src="https://api.iconify.design/lucide:swords.svg?color=%23FF007F" width="35" style="vertical-align: middle;" />
-  </h2>
 
-  <table align="center" style="border: none; background-color: transparent;">
-    <tr>
-      <td align="center" style="border: none;">
-        <img src="https://github-readme-stats.vercel.app/api?username=Dhani1141&show_icons=true&bg_color=0D1117&title_color=FACC15&text_color=FFFFFF&icon_color=00E5FF&border_color=30363D&include_all_commits=true" alt="GitHub Stats">
-      </td>
-      <td align="center" style="border: none;">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhani1141&layout=compact&bg_color=0D1117&title_color=FACC15&text_color=FFFFFF&border_color=30363D" alt="Top Languages">
-      </td>
-    </tr>
-  </table>
-  
-  <br>
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dhani1141&theme=dark&background=0D1117&stroke=FACC15&ring=FF007F&fire=00E5FF" alt="GitHub Streak">
+<img width="100%" src="./assets/stats.svg" alt="GitHub Telemetry and Languages" />
+
+<sub>Auto-generated daily via GitHub GraphQL API &amp; GitHub Actions.</sub>
+
 </div>
 
-<br><br>
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<!-- ═══════════════════ TECH ARSENAL ═══════════════════ -->
+## <img src="./assets/icon-stack.svg" width="24" align="center" /> &nbsp;Tech Arsenal
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dhani1141&bg_color=0D1117&color=FACC15&line=00E5FF&point=FF007F&area=true&hide_border=true" alt="Activity Graph">
+
+**Core Stack (Production)**
+
+<img src="https://skillicons.dev/icons?i=ts,js,python,php,nextjs,react,tailwind,threejs&theme=dark" alt="Core Stack" />
+
+<br/><br/>
+
+**Backend, Infra, Tools &amp; IoT**
+
+<img src="https://skillicons.dev/icons?i=laravel,fastapi,nodejs,docker,linux,nginx,arduino,git,vercel&theme=dark" alt="Backend Infra and IoT" />
+
 </div>
 
-<br><br>
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<!-- ═══════════════════ CODE SHIPPED ═══════════════════ -->
+## <img src="./assets/icon-code.svg" width="24" align="center" /> &nbsp;Code Written &amp; Shipped
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/trinib/trinib/main/images/marquee.svg" width="100%" alt="Pacman Border" />
-  
-  <br><br>
 
-  <p style="color: #00E5FF; font-family: monospace;">
-    <em>To enable the Pac-Man Contribution Graph, insert GitHub Action token.</em>
-  </p>
-  
-  <p style="color: #FFFFFF;">
-    <img src="https://api.iconify.design/lucide:ghost.svg?color=%23FACC15" width="26" style="vertical-align: middle;" />
-    <em style="font-size: 18px;">Every bug eaten is a step closer to high score!</em>
-    <img src="https://api.iconify.design/lucide:ghost.svg?color=%23FF007F" width="26" style="vertical-align: middle;" />
-  </p>
+<img width="100%" src="./assets/commit-langs.svg" alt="Code Written and Shipped" />
 
-  <br>
-  
-  <img src="https://komarev.com/ghpvc/?username=Dhani1141&style=for-the-badge&color=FACC15&label=COINS+INSERTED" alt="Profile Views">
-  
-  <br><br>
-  <img src="https://raw.githubusercontent.com/trinib/trinib/main/images/marquee.svg" width="100%" alt="Pacman Border" />
+<sub>Net source-code lines changed across owned repositories — lockfiles, SVG, and Markdown noise excluded.</sub>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<!-- ═══════════════════ CONTRIBUTION MATRIX ═══════════════════ -->
+## <img src="./assets/icon-contrib.svg" width="24" align="center" /> &nbsp;Contribution Matrix
+
+<div align="center">
+
+<img width="95%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Calendar" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dhani1141/Dhani1141/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dhani1141/Dhani1141/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Dhani1141/Dhani1141/output/github-snake.svg" width="100%" />
+</picture>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+## <img src="./assets/icon-connect.svg" width="24" align="center" /> &nbsp;Connect &amp; Explore
+
+<div align="center">
+
+<a href="https://github.com/Dhani1141"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" /></a>
+<a href="https://nyukprem.vercel.app"><img src="https://img.shields.io/badge/Nyuk's_Live-06B6D4?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Nyuk's Live" /></a>
+<a href="https://logbook-instan.vercel.app"><img src="https://img.shields.io/badge/Logbook_Instan-6366F1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Logbook Instan" /></a>
+<a href="https://skor-bulutangkis.vercel.app"><img src="https://img.shields.io/badge/BWF_Tournament-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="BWF Tournament" /></a>
+
+<br/><br/>
+
+<sub><i>"Ship clean systems, automate the boring parts, and keep building."</i></sub>
+
 </div>

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" fill="none" role="img" aria-label="Dhani Elkunyuk's — Fullstack Engineer, Backend Architect, IoT Builder">
+  <title>Dhani Elkunyuk's — Fullstack Engineer · Backend Architect · IoT Builder</title>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cardGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161E2E" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0D1320" stop-opacity="0.92"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1280" height="540" rx="24"/>
+    </clipPath>
+    <path id="orbitRing" d="M 970 330 m -92 0 a 92 92 0 1 1 184 0 a 92 92 0 1 1 -184 0"/>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+    @keyframes floatAlt { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(7px); } }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(1.25); } }
+    @keyframes dashFlow { to { stroke-dashoffset: -48; } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes barReveal { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .spinRing { animation: spin 20s linear infinite; transform-origin: 970px 330px; transform-box: view-box; }
+    .float1 { animation: floatSlow 5.5s ease-in-out infinite; }
+    .float2 { animation: floatAlt 6.5s ease-in-out infinite; }
+    .pulse { animation: pulseDot 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .flow { stroke-dasharray: 6 10; animation: dashFlow 2.6s linear infinite; }
+    .u1 { animation: fadeUp 0.7s cubic-bezier(.16,1,.3,1) 0.05s both; }
+    .u2 { animation: fadeUp 0.75s cubic-bezier(.16,1,.3,1) 0.15s both; }
+    .u3 { animation: fadeUp 0.8s cubic-bezier(.16,1,.3,1) 0.25s both; }
+    .u4 { animation: fadeUp 0.8s cubic-bezier(.16,1,.3,1) 0.35s both; }
+    .u5 { animation: fadeUp 0.8s cubic-bezier(.16,1,.3,1) 0.45s both; }
+    .barIn { animation: barReveal 1.2s cubic-bezier(.22,1,.36,1) 0.1s both; transform-origin: 0 535px; transform-box: view-box; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <!-- Canvas & subtle grid -->
+    <rect width="1280" height="540" fill="#090D16"/>
+    <rect width="1280" height="540" fill="url(#grid)"/>
+
+    <!-- Atmospheric glows -->
+    <circle cx="990" cy="240" r="320" fill="url(#glowIndigo)"/>
+    <circle cx="820" cy="360" r="260" fill="url(#glowCyan)"/>
+    <circle cx="180" cy="120" r="220" fill="url(#glowCyan)" opacity="0.5"/>
+
+    <!-- Top meta header -->
+    <text x="56" y="54" class="mono" font-size="13" font-weight="600" letter-spacing="2.2" fill="#94A3B8">DHANI1141 // SYSTEM.PROFILE</text>
+    <text x="1224" y="54" text-anchor="end" class="mono" font-size="13" font-weight="600" letter-spacing="2.2" fill="#94A3B8">PORTFOLIO 2026 · SAMARINDA, ID</text>
+    <line x1="56" y1="74" x2="1224" y2="74" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Left column: Editorial identity -->
+    <g class="u1">
+      <rect x="56" y="116" width="388" height="32" rx="16" fill="#0F172A" stroke="#1E293B"/>
+      <circle class="pulse" cx="76" cy="132" r="4.5" fill="#10B981"/>
+      <text x="90" y="136.5" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#CBD5E1">AVAILABLE FOR COLLABORATION &amp; SYSTEM BUILDS</text>
+    </g>
+
+    <text x="56" y="232" class="sans u2" font-size="86" font-weight="800" letter-spacing="-3" fill="#F8FAFC">DHANI</text>
+    <text x="56" y="322" class="sans u3" font-size="86" font-weight="800" letter-spacing="-3" fill="#F8FAFC">ELKUNYUK&apos;S<tspan fill="#06B6D4">.</tspan></text>
+
+    <rect x="56" y="352" width="540" height="2" fill="url(#accentBar)" opacity="0.8"/>
+
+    <text x="56" y="392" class="mono u4" font-size="16" font-weight="700" letter-spacing="2.4" fill="#E2E8F0">
+      <tspan fill="#06B6D4">FULLSTACK ENGINEER</tspan> · BACKEND ARCHITECT · <tspan fill="#A78BFA">IOT BUILDER</tspan>
+    </text>
+    <text x="56" y="432" class="sans u5" font-size="20" font-weight="400" fill="#94A3B8">Turning complex workflows into fast, automated web systems.</text>
+
+    <!-- Quick metrics pills -->
+    <g class="u5">
+      <rect x="56" y="462" width="146" height="30" rx="8" fill="#0D1117" stroke="#1E293B"/>
+      <text x="72" y="481.5" class="mono" font-size="12" fill="#06B6D4">UMKT · INFORMATICS</text>
+
+      <rect x="214" y="462" width="166" height="30" rx="8" fill="#0D1117" stroke="#1E293B"/>
+      <text x="230" y="481.5" class="mono" font-size="12" fill="#A78BFA">NEXT.JS · LARAVEL</text>
+
+      <rect x="392" y="462" width="154" height="30" rx="8" fill="#0D1117" stroke="#1E293B"/>
+      <text x="408" y="481.5" class="mono" font-size="12" fill="#10B981">12+ LIVE APPS</text>
+    </g>
+
+    <!-- Right column: Cyber-architecture illustration -->
+    <!-- Circuit paths -->
+    <path d="M 760 210 H 850 V 330 H 970" stroke="#1E293B" stroke-width="2" fill="none"/>
+    <path class="flow" d="M 760 210 H 850 V 330 H 970" stroke="#06B6D4" stroke-width="2" fill="none"/>
+    <path d="M 1180 185 H 1085 V 330 H 970" stroke="#1E293B" stroke-width="2" fill="none"/>
+    <path class="flow" d="M 1180 185 H 1085 V 330 H 970" stroke="#8B5CF6" stroke-width="2" fill="none"/>
+
+    <!-- Top-left floating server/API card -->
+    <g class="float1">
+      <rect x="742" y="130" width="236" height="114" rx="14" fill="url(#cardGlass)" stroke="#30363D"/>
+      <circle cx="764" cy="150" r="4.5" fill="#FF5F57"/>
+      <circle cx="780" cy="150" r="4.5" fill="#FEBC2E"/>
+      <circle cx="796" cy="150" r="4.5" fill="#28C840"/>
+      <text x="958" y="154" text-anchor="end" class="mono" font-size="10.5" fill="#06B6D4">api.gateway</text>
+      <line x1="742" y1="168" x2="978" y2="168" stroke="#1E293B"/>
+      <text x="760" y="191" class="mono" font-size="12" fill="#94A3B8">POST <tspan fill="#E2E8F0">/v1/engine/deploy</tspan></text>
+      <text x="760" y="213" class="mono" font-size="12" fill="#10B981">200 OK · edge: 14ms</text>
+      <rect x="760" y="224" width="110" height="5" rx="2.5" fill="#06B6D4" opacity="0.75"/>
+      <rect x="876" y="224" width="76" height="5" rx="2.5" fill="#1E293B"/>
+    </g>
+
+    <!-- Top-right floating IoT / Container card -->
+    <g class="float2">
+      <rect x="1008" y="114" width="214" height="110" rx="14" fill="url(#cardGlass)" stroke="#30363D"/>
+      <text x="1026" y="142" class="mono" font-size="11" font-weight="700" fill="#A78BFA">RUNTIME CLUSTER</text>
+      <rect x="1166" y="128" width="40" height="18" rx="9" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.5"/>
+      <text x="1186" y="140.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#10B981">UP</text>
+      <line x1="1026" y1="156" x2="1204" y2="156" stroke="#1E293B"/>
+      <text x="1026" y="178" class="mono" font-size="11.5" fill="#CBD5E1">docker · nginx · linux</text>
+      <text x="1026" y="198" class="mono" font-size="11.5" fill="#94A3B8">mqtt · iot-telemetry</text>
+    </g>
+
+    <!-- Center orbital badge -->
+    <g>
+      <circle cx="970" cy="330" r="118" fill="#0B1220" stroke="#1E293B" stroke-width="1.5"/>
+      <circle cx="970" cy="330" r="68" fill="#0F172A" stroke="#06B6D4" stroke-opacity="0.35" stroke-width="1.5"/>
+      <g class="spinRing">
+        <text class="mono" font-size="12.5" font-weight="700" letter-spacing="3.2" fill="#E2E8F0">
+          <textPath href="#orbitRing">FULLSTACK • BACKEND • IOT • 2026 • </textPath>
+        </text>
+      </g>
+      <!-- Core vector emblem (code brackets) -->
+      <circle cx="970" cy="330" r="34" fill="#06B6D4" fill-opacity="0.14" stroke="#06B6D4" stroke-width="2"/>
+      <path d="M 959 322 L 950 330 L 959 338 M 981 322 L 990 330 L 981 338 M 974 319 L 966 341" stroke="#F8FAFC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Bottom-right status chip -->
+    <g class="float1">
+      <rect x="1038" y="424" width="184" height="58" rx="12" fill="url(#cardGlass)" stroke="#30363D"/>
+      <circle cx="1058" cy="444" r="4" fill="#F59E0B"/>
+      <text x="1070" y="448" class="mono" font-size="11" font-weight="700" fill="#F8FAFC">VERCEL EDGE</text>
+      <text x="1054" y="468" class="mono" font-size="11" fill="#94A3B8">ci/cd: auto-synced</text>
+    </g>
+
+    <!-- Bottom progress accent bar -->
+    <rect class="barIn" x="0" y="535" width="1280" height="5" fill="url(#accentBar)"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1279" height="539" rx="24" fill="none" stroke="#30363D"/>
+</svg>
