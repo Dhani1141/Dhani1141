@@ -5,11 +5,10 @@
 
 <br/><br/>
 
-<a href="https://nyukprem.vercel.app"><img src="https://img.shields.io/badge/Nyuk's_App-06B6D4?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Nyuk's App" /></a>
-<a href="https://logbook-instan.vercel.app"><img src="https://img.shields.io/badge/Logbook_Instan-6366F1?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=0D1117" alt="Logbook Instan" /></a>
-<a href="https://skor-bulutangkis.vercel.app"><img src="https://img.shields.io/badge/BWF_Bracket-8B5CF6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0D1117" alt="Skor Bulutangkis" /></a>
-<a href="https://github.com/Dhani1141?tab=repositories"><img src="https://img.shields.io/badge/Repositories-10B981?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Repositories" /></a>
-<img src="https://komarev.com/ghpvc/?username=Dhani1141&label=Profile+Views&color=06B6D4&style=for-the-badge&labelColor=0D1117" alt="Profile Views" />
+<a href="https://nyukprem.vercel.app"><img src="./assets/badge-nyuks.svg" alt="Nyuk's App" /></a>&nbsp;
+<a href="https://logbook-instan.vercel.app"><img src="./assets/badge-logbook.svg" alt="Logbook Instan" /></a>&nbsp;
+<a href="https://skor-bulutangkis.vercel.app"><img src="./assets/badge-bwf.svg" alt="BWF Bracket" /></a>&nbsp;
+<a href="https://github.com/Dhani1141?tab=repositories"><img src="./assets/badge-repos.svg" alt="19 Repositories" /></a>
 
 </div>
 
@@ -24,7 +23,7 @@
 
 </div>
 
-**Fullstack Engineer &amp; Backend Architect** based in **Samarinda, Indonesia** 🇮🇩
+**Fullstack Engineer &amp; Backend Architect** based in **Samarinda, Indonesia**
 
 Currently studying **Informatics Engineering** at **Universitas Muhammadiyah Kalimantan Timur (UMKT)**. I enjoy turning repetitive, messy workflows into fast, automated web systems — spanning **Next.js / TypeScript** web apps, **Laravel &amp; FastAPI** backends, headless PDF/automation engines, and **Linux / Docker / IoT** infrastructure.
 
@@ -129,10 +128,14 @@ Currently studying **Informatics Engineering** at **Universitas Muhammadiyah Kal
 
 <div align="center">
 
-<a href="https://github.com/Dhani1141"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" /></a>
-<a href="https://nyukprem.vercel.app"><img src="https://img.shields.io/badge/Nyuk's_Live-06B6D4?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Nyuk's Live" /></a>
-<a href="https://logbook-instan.vercel.app"><img src="https://img.shields.io/badge/Logbook_Instan-6366F1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Logbook Instan" /></a>
-<a href="https://skor-bulutangkis.vercel.app"><img src="https://img.shields.io/badge/BWF_Tournament-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="BWF Tournament" /></a>
+<a href="https://github.com/Dhani1141"><img src="./assets/badge-github.svg" alt="GitHub @Dhani1141" /></a>&nbsp;
+<a href="https://nyukprem.vercel.app"><img src="./assets/badge-nyuks.svg" alt="Nyuk's App" /></a>&nbsp;
+<a href="https://logbook-instan.vercel.app"><img src="./assets/badge-logbook.svg" alt="Logbook Instan" /></a>&nbsp;
+<a href="https://skor-bulutangkis.vercel.app"><img src="./assets/badge-bwf.svg" alt="BWF Bracket" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Dhani1141&label=PROFILE+VIEWS&color=06B6D4&style=flat-square" alt="Profile Views" />
 
 <br/><br/>
 
