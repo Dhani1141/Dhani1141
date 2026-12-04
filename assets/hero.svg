@@ -143,12 +143,14 @@
       <path d="M 959 322 L 950 330 L 959 338 M 981 322 L 990 330 L 981 338 M 974 319 L 966 341" stroke="#F8FAFC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
 
-    <!-- Bottom-right status chip -->
+    <!-- Bottom-right arcade telemetry chip -->
     <g class="float1">
-      <rect x="1038" y="424" width="184" height="58" rx="12" fill="url(#cardGlass)" stroke="#30363D"/>
-      <circle cx="1058" cy="444" r="4" fill="#F59E0B"/>
-      <text x="1070" y="448" class="mono" font-size="11" font-weight="700" fill="#F8FAFC">VERCEL EDGE</text>
-      <text x="1054" y="468" class="mono" font-size="11" fill="#94A3B8">ci/cd: auto-synced</text>
+      <rect x="1024" y="424" width="198" height="60" rx="12" fill="url(#cardGlass)" stroke="#30363D"/>
+      <path d="M 1046 444 L 1051.5 440 A 6.5 6.5 0 1 0 1051.5 448 Z" fill="#FACC15"/>
+      <circle cx="1057" cy="444" r="1.4" fill="#06B6D4"/>
+      <path d="M 1064 443 A 4.5 4.5 0 0 1 1073 443 L 1073 448 L 1071 446.5 L 1068.5 448 L 1066 446.5 L 1064 448 Z" fill="#EF4444"/>
+      <text x="1082" y="447.5" class="mono" font-size="10.5" font-weight="700" fill="#FACC15">PAC-ENGINE // LIVE</text>
+      <text x="1040" y="468" class="mono" font-size="10.5" fill="#94A3B8">eating bugs · edge synced</text>
     </g>
 
     <!-- Bottom progress accent bar -->

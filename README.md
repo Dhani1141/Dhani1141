@@ -12,7 +12,9 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<br/>
+
+<img src="./assets/pacman-bar.svg" width="100%" alt="Pac-Man Bug Hunter Arcade Track" />
 
 <!-- ═══════════════════ ABOUT ═══════════════════ -->
 ## <img src="./assets/icon-about.svg" width="24" align="center" /> &nbsp;About Me
@@ -105,7 +107,7 @@ Currently studying **Informatics Engineering** at **Universitas Muhammadiyah Kal
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 <!-- ═══════════════════ CONTRIBUTION MATRIX ═══════════════════ -->
-## <img src="./assets/icon-contrib.svg" width="24" align="center" /> &nbsp;Contribution Matrix
+## <img src="./assets/icon-pacman.svg" width="24" align="center" /> &nbsp;Arcade &amp; Contribution Matrix
 
 <div align="center">
 
@@ -114,10 +116,12 @@ Currently studying **Informatics Engineering** at **Universitas Muhammadiyah Kal
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dhani1141/Dhani1141/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dhani1141/Dhani1141/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Dhani1141/Dhani1141/output/github-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dhani1141/Dhani1141/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dhani1141/Dhani1141/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/Dhani1141/Dhani1141/output/pacman-contribution-graph.svg" width="100%" />
 </picture>
+
+<sub>Pac-Man &amp; ghosts dynamically play through my real GitHub commits — regenerated automatically via GitHub Actions.</sub>
 
 </div>
 

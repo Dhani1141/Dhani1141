@@ -1,4 +1,4 @@
-name: Generate Snake Animation
+name: Generate Pac-Man Contribution Graph
 
 on:
   schedule:
@@ -8,24 +8,26 @@ on:
     branches:
       - main
     paths:
-      - ".github/workflows/snake.yml"
+      - ".github/workflows/pacman.yml"
       - "README.md"
 
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
     steps:
-      - name: Generate snake SVGs
-        uses: Platane/snk/svg-only@v3
+      - name: Generate Pac-Man contribution graph SVGs
+        uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg?palette=github-light&color_snake=#06b6d4&color_dots=#e2e8f0,#99f6e4,#38bdf8,#6366f1,#8b5cf6
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#06b6d4&color_dots=#161b22,#0e7490,#06b6d4,#6366f1,#a855f7
+          github_token: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          games: "pacman"
+          player_style: "opportunistic"
+          hide_month_labels: "false"
 
-      - name: Push to output branch
+      - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
