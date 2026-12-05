@@ -35,11 +35,11 @@
 
     
     <g class="rise" style="animation-delay:0.08s">
-      <text x="56" y="118" class="stat-num" fill="#06B6D4">167</text>
+      <text x="56" y="118" class="stat-num" fill="#06B6D4">169</text>
       <text x="56" y="140" class="stat-label">Contributions (1y)</text>
     </g>
     <g class="rise" style="animation-delay:0.14s">
-      <text x="252" y="118" class="stat-num" fill="#8B5CF6">151</text>
+      <text x="252" y="118" class="stat-num" fill="#8B5CF6">153</text>
       <text x="252" y="140" class="stat-label">Commits (1y)</text>
     </g>
     <g class="rise" style="animation-delay:0.2s">
@@ -117,7 +117,7 @@
       </rect>
     </g>
 
-    <text x="56" y="282" class="foot">profile repo excluded from languages · updated 2026-12-04</text>
+    <text x="56" y="282" class="foot">profile repo excluded from languages · updated 2026-12-05</text>
   </g>
 
   <rect x="0.5" y="0.5" width="999" height="309" rx="16" fill="none" stroke="#30363D" stroke-opacity="0.8"/>
