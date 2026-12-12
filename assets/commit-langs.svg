@@ -19,38 +19,38 @@
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.1s" fill="freeze"/>
       <text x="56" y="113" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">JavaScript</text>
-      <text x="286" y="113" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" fill="#94A3B8">2,776 lines</text>
+      <text x="286" y="113" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" fill="#94A3B8">4,528 lines</text>
       <rect x="310" y="102" width="470" height="12" rx="6" fill="#1E293B"/>
       <rect x="310" y="102" width="0" height="12" rx="6" fill="#06B6D4">
-        <animate attributeName="width" from="0" to="222.34" dur="1.0s" begin="0.1s"
+        <animate attributeName="width" from="0" to="264.83" dur="1.0s" begin="0.1s"
                  fill="freeze" calcMode="spline" keySplines="0.2 0.7 0.3 1"/>
       </rect>
-      <text x="800" y="113" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="600" fill="#06B6D4">47.3%</text>
+      <text x="800" y="113" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="600" fill="#06B6D4">56.3%</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.18s" fill="freeze"/>
       <text x="56" y="151" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">HTML</text>
-      <text x="286" y="151" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" fill="#94A3B8">2,200 lines</text>
+      <text x="286" y="151" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" fill="#94A3B8">2,583 lines</text>
       <rect x="310" y="140" width="470" height="12" rx="6" fill="#1E293B"/>
       <rect x="310" y="140" width="0" height="12" rx="6" fill="#6366F1">
-        <animate attributeName="width" from="0" to="176.21" dur="1.0s" begin="0.18s"
+        <animate attributeName="width" from="0" to="151.07" dur="1.0s" begin="0.18s"
                  fill="freeze" calcMode="spline" keySplines="0.2 0.7 0.3 1"/>
       </rect>
-      <text x="800" y="151" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="600" fill="#6366F1">37.5%</text>
+      <text x="800" y="151" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="600" fill="#6366F1">32.1%</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.26s" fill="freeze"/>
       <text x="56" y="189" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">CSS</text>
-      <text x="286" y="189" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" fill="#94A3B8">892 lines</text>
+      <text x="286" y="189" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" fill="#94A3B8">925 lines</text>
       <rect x="310" y="178" width="470" height="12" rx="6" fill="#1E293B"/>
       <rect x="310" y="178" width="0" height="12" rx="6" fill="#8B5CF6">
-        <animate attributeName="width" from="0" to="71.45" dur="1.0s" begin="0.26s"
+        <animate attributeName="width" from="0" to="54.10" dur="1.0s" begin="0.26s"
                  fill="freeze" calcMode="spline" keySplines="0.2 0.7 0.3 1"/>
       </rect>
-      <text x="800" y="189" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="600" fill="#8B5CF6">15.2%</text>
+      <text x="800" y="189" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="600" fill="#8B5CF6">11.5%</text>
     </g>
 
-    <text x="56" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#94A3B8">2 commits · 5,868 lines of code changed across 1 active repos</text>
+    <text x="56" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#94A3B8">4 commits · 8,036 lines of code changed across 1 active repos</text>
   </g>
 
   <rect x="0.5" y="0.5" width="999" height="235" rx="16" fill="none" stroke="#30363D" stroke-opacity="0.8"/>
